@@ -90,8 +90,8 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 * Staked consensus with voting power proportionally weighted by token holdings [perhaps as a default setting, but make voting weights designable by registry creators]
 * stakeDeposit does not mean a Curator’s token holdings. It’s a unit deposit related to curation voting for a piece of data. The amount is to be determined (in concert with other values e.g. token pricing curves, challengeDeposits, rewards, etc).
 * Greater than 2/3 majority vote to curate or formally accept a piece of data onto the registry
-* [Design Hole: I am unsure if we should include validation rewards for Data Registry curation. We will likely need them for Stewards and Network Token economics.]
-* [Design Hole: Right now the most fundamental remaining question to me is whether or not Makers should stake their data entries. If so, Makers and Curators can merge and the voting mechanics greatly simplify. However, this means that data contributors would not only have to work to earn coin, but also pay for it. I’m not sure that’s something the market would bear i.e. why would I pay you to let me give you something?]
+* [Note: _Designing rewards for Data Registry curation work is currently under debate._]
+* [Note: _A fundamental and unresolved question to me is whether or not Makers should stake their data entries. If so, Makers and Curators can effectively merge as a single class and the voting mechanics greatly simplify. However, this means that data contributors would not only have to work to earn coin, but also pay for it. That may create significant to early adoption._]
 
 ### Challenge Escalation
 * [5] day period when any token holder can challenge a result by bonding a challengeDeposit > stakeDeposit
