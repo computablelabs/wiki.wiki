@@ -12,9 +12,9 @@ Computable Labs is leveraging these tailwinds to develop a new kind of decentral
 In the near term, network use cases include data markets, data on demand and as a service, and data cooperatives for scientific disciplines e.g. genomics. The long-term ambition of this project is to encode the physical world into structured data so intelligent agents can learn and simulate any kind of real-world complex system from large cities to human biology.
 
 
-### <Data Entrepreneurs>
+### [Data Entrepreneurs]
 
-### <Data Commons and Cooperatives>
+### [Data Commons and Cooperatives]
 
 
 
@@ -83,7 +83,7 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 
 
 ## Data Registry Protocol
-< Note: _Validating data in order to add it to a Data Registry follows a proof-of-stake consensus model where voting power is weighted by ownership of Registry Tokens. More details will come soon in the form of a formal publication with the technical design. In the meanwhile, the flow diagram and notes below capture much of our current thinking, which of course is constantly evolving. We'd love you opinions!_ >
+[Note: _Validating data in order to add it to a Data Registry follows a proof-of-stake consensus model where voting power is weighted by ownership of Registry Tokens. More details will come soon in the form of a formal publication with the technical design. In the meanwhile, the flow diagram and notes below capture much of our current thinking, which of course is constantly evolving. We'd love you opinions!_]
 
 ### Data Curation
 * [3] day voting period
@@ -102,7 +102,7 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 * If challengeDeposit > forkThreshold, enter forking period.
 * All tokens holders on a registry have [30] days to adopt one of the two forked registries.
 * Adoption of one registry means token holdings on the other registry get burned (frozen or locked away in practice).
-* < Note: _It may appear lucrative to some attackers to run and fork a bunch of data registries. One possible defense mechanism is if your forked registry has minority adoption, economics are automatically reset so you start with a far lower market cap versus the registry that has majority adoption. This is an active issue we are working on._ >
+* [Note: _It may appear lucrative to some attackers to run and fork a bunch of data registries. One possible defense mechanism is if your forked registry has minority adoption, economics are automatically reset so you start with a far lower market cap versus the registry that has majority adoption. This is an active issue we are working on._]
 
 ### Slashing Conditions
 * Minority data curators who do not challenge results.
@@ -134,11 +134,11 @@ Create a Data Terminal protocol so that the data collected into Data Registries 
 
 ### Phase III
 Build on the ability to securely ship data from Phase II to realize privacy properties through secure blockchain-coordinated distributed computing. Achieve privacy-preserving computation so that use cases are unlocked for highly sensitive data where data leakage is intolerable.
-< Note: _We have some very early, but also very exciting plans in the works for this..._ >
+[Note: _We have some very early, but also very exciting plans in the works for this..._]
 
 
 
-<Applications>
+[Applications]
 
-<Economics>
+[Economics]
 
