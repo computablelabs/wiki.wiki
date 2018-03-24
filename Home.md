@@ -1,5 +1,6 @@
 # Computable
-Tokenized Data Marketplace for Intelligent Agents
+**Tokenized Data Marketplace for Intelligent Agents**
+_Welcome to the Computable Protocol Wiki! We will create living documents early and often here to keep our community updated on research & development, tutorials, proposals, FAQs and more. In addition, we will publish formal technical papers as our research solidifies on an ongoing basis. We invite suggestions and contributions (just open an issue and we will review)._
 
 ## Motivation
 ### Making the World Computable
