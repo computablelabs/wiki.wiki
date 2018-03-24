@@ -1,4 +1,4 @@
-_Welcome to the Computable Protocol Wiki! We will create living documents early and often here to keep our community updated on research & development, tutorials, proposals, FAQs and more. In addition, we will publish formal technical papers on an ongoing basis as our research solidifies. We invite feedback, questions, and contributions -- just open an issue and we will review!_
+_Welcome to the Computable Protocol Wiki! We will create living documents here early and often to keep our community updated on research & development, proposals, tutorials, FAQs and more. You will get an early look at our work in progress, sometimes in a raw form, because we think openness is crucial for bringing collaborators together around our shared goals. In addition, we will publish formal technical papers on an ongoing basis as our research solidifies. We invite feedback, questions, and contributions both here and in our other repos -- just open an issue and we will review!_
 
 # Computable
 **Tokenized Data Marketplace for Intelligent Agents**
