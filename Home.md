@@ -85,6 +85,8 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 ## Data Registry Protocol
 [Note: _Validating data in order to add it to a Data Registry follows a proof-of-stake consensus model where voting power is weighted by ownership of Registry Tokens. More details will come soon in the form of a formal publication with the technical design. In the meanwhile, the flow diagram and notes below capture much of our current thinking, which of course is constantly evolving. We'd love you opinions!_]
 
+![Data Registry protocol flow diagram](https://github.com/computablelabs/wiki/blob/master/images/Flow_diagram_20180323.png)
+
 ### Data Curation
 * [3] day voting period
 * Staked consensus with voting power proportionally weighted by token holdings [perhaps as a default setting, but make voting weights designable by registry creators]
@@ -136,6 +138,7 @@ Create a Data Terminal protocol so that the data collected into Data Registries 
 Build on the ability to securely ship data from Phase II to realize privacy properties through secure blockchain-coordinated distributed computing. Achieve privacy-preserving computation so that use cases are unlocked for highly sensitive data where data leakage is intolerable.
 [Note: _We have some very early, but also very exciting plans in the works for this..._]
 
+![Computable protocol roadmap](https://github.com/computablelabs/wiki/blob/master/images/Roadmap_20180323.png)
 
 
 [Applications]
