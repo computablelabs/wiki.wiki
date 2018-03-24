@@ -72,7 +72,7 @@ Second, Stewards ensure Data Registry interoperability so that fungible Network 
 
 Beyond just maintaining the network, Stewards are also expected to play a strong role in leading and governing the open source Computable Labs community. This includes setting a technology roadmap, contributing to development, dispute resolution, and community growth among other things.
 
-<Note: _We are in development of protocol mechanics for Stewards and Network Tokens whereby work (i.e. spot checking data, testing liveness, random challenges, inserting fake data, etc) is randomly assigned to Stewards who earn Network Tokens for work performed. More to come._>
+< Note: _We are in development of protocol mechanics for Stewards and Network Tokens whereby work (i.e. spot checking data, testing liveness, random challenges, inserting fake data, etc) is randomly assigned to Stewards who earn Network Tokens for work performed. More to come._ >
 
 #### Two Tokens and Adversarial Value Creation
 Curators and Makers on our network are short term adversarial, but long term aligned. Makers earn Registry Tokens by successfully contributing data to a registry. Curators earn Registry Tokens when they correctly validate or invalidate submissions by Makers. Thus, Curators and Makers seemingly engage in an adversarial game whereby Makers are motivated to submit as much data as possible while Curators want to filtrate that firehose.
@@ -83,13 +83,13 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 
 
 ## Data Registry Protocol
-<Note: _Validating data in order to add it to a Data Registry follows a proof-of-stake consensus model where voting power is weighted by ownership of Registry Tokens. More details will come soon in the form of a formal publication with the technical design. In the meanwhile, the flow diagram and notes below capture much of our current thinking, which of course is constantly evolving. We'd love you opinions!_>
+< Note: _Validating data in order to add it to a Data Registry follows a proof-of-stake consensus model where voting power is weighted by ownership of Registry Tokens. More details will come soon in the form of a formal publication with the technical design. In the meanwhile, the flow diagram and notes below capture much of our current thinking, which of course is constantly evolving. We'd love you opinions!_ >
 
 ### Data Curation
 * [3] day voting period
 * Staked consensus with voting power proportionally weighted by token holdings [perhaps as a default setting, but make voting weights designable by registry creators]
 * stakeDeposit does not mean a Curator’s token holdings. It’s a unit deposit related to curation voting for a piece of data. The amount is to be determined (in concert with other values e.g. token pricing curves, challengeDeposits, rewards, etc).
-* >2/3 majority vote to curate or formally accept a piece of data onto the registry
+* Greater than 2/3 majority vote to curate or formally accept a piece of data onto the registry
 * [Design Hole: I am unsure if we should include validation rewards for Data Registry curation. We will likely need them for Stewards and Network Token economics.]
 * [Design Hole: Right now the most fundamental remaining question to me is whether or not Makers should stake their data entries. If so, Makers and Curators can merge and the voting mechanics greatly simplify. However, this means that data contributors would not only have to work to earn coin, but also pay for it. I’m not sure that’s something the market would bear i.e. why would I pay you to let me give you something?]
 
@@ -102,7 +102,7 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 * If challengeDeposit > forkThreshold, enter forking period.
 * All tokens holders on a registry have [30] days to adopt one of the two forked registries.
 * Adoption of one registry means token holdings on the other registry get burned (frozen or locked away in practice).
-* <Note: _It may appear lucrative to some attackers to run and fork a bunch of data registries. One possible defense mechanism is if your forked registry has minority adoption, economics are automatically reset so you start with a far lower market cap versus the registry that has majority adoption. This is an active issue we are working on._>
+* < Note: _It may appear lucrative to some attackers to run and fork a bunch of data registries. One possible defense mechanism is if your forked registry has minority adoption, economics are automatically reset so you start with a far lower market cap versus the registry that has majority adoption. This is an active issue we are working on._ >
 
 ### Slashing Conditions
 * Minority data curators who do not challenge results.
@@ -133,7 +133,8 @@ Develop and launch the Data Registry Protocol described above. Incentivize commu
 Create a Data Terminal protocol so that the data collected into Data Registries can be securely shipped to users and buyers. This enables active data markets in the near term, but these data markets will include data leakage since raw data is transferred to buyers. Early implementation will focus on encrypted end-to-end data transfer from local clients. Local clients as defined here can mean local computers but also personal storage services like Google Drive, Dropbox, AWS and more. The intention is to also expand storage nodes to decentralized providers like Filecoin and others when those networks are technologically ready. Data Registry interoperability relies on the Data Terminal protocol to create a single query layer and enable a universal data market that cuts across all registries.
 
 ### Phase III
-Build on the ability to securely ship data from Phase II to realize privacy properties through secure blockchain-coordinated distributed computing. Achieve privacy-preserving computation so that use cases are unlocked for highly sensitive data where data leakage is intolerable. <Note: _We have some very early, but also very exciting plans in the works for this..._>
+Build on the ability to securely ship data from Phase II to realize privacy properties through secure blockchain-coordinated distributed computing. Achieve privacy-preserving computation so that use cases are unlocked for highly sensitive data where data leakage is intolerable.
+< Note: _We have some very early, but also very exciting plans in the works for this..._ >
 
 
 
