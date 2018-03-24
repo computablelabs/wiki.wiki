@@ -109,7 +109,7 @@ This dual-token structure provides a subtle but important incentive mechanic. Fa
 * Those on the losing side of challenges lose their challengeDeposits (perhaps to challenge winners).
 * Forking conditions as described above
 
-### <Rewards>
+### [Rewards]
 _More to come_
 
 ### Quasi-Finality
