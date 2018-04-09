@@ -1,3 +1,5 @@
+**_Formal technical publication for this work coming soon._**
+
 ## Network Overview
 
 ### Token-Curated Data Registries
