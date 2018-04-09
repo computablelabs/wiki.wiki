@@ -34,7 +34,4 @@ Build on the ability to securely ship data from Phase II to realize privacy prop
 ![Computable protocol roadmap](https://github.com/computablelabs/wiki/blob/master/images/Roadmap_20180323.png)
 
 
-[Applications]
-
-[Economics]
 
